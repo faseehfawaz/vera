@@ -1,0 +1,8 @@
+review_id,business_id,reviewer_id,rating,review_text,review_date
+1,B001,U1,4,"Nice place",2025-01-01
+2,B001,U2,5,"Good food",2025-01-05
+3,B001,U3,4,"Friendly staff",2025-01-10
+4,B002,U10,5,"Amazing food highly recommended",2025-01-15
+5,B002,U11,5,"Amazing food highly recommended",2025-01-15
+6,B002,U12,5,"Amazing food highly recommended",2025-01-15
+7,B002,U13,5,"Amazing food highly recommended",2025-01-15
